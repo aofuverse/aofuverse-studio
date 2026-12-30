@@ -1,0 +1,11 @@
+video 1920x1080 fps=30 duration=5 bg=#10131b
+font bold=../assets/bold.ttf
+circle x=960 y=540 r=420 fill=#1b2332
+  scale 0:0.3 1.1:1 outexpo
+text "Motion" font=bold size=220 x=960 y=490 fill=#fff6ea
+  y 0:645 0.8:490 outexpo
+  opacity 0:0 0.2:1
+rect x=960 y=660 w=760 h=12 fill=#ffad44
+  reveal 0.35:0 1.05:1 snap
+text "WITH CODE" font=bold size=54 x=960 y=750 fill=#ffad44
+  opacity 0.8:0 1.1:1

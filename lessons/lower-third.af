@@ -1,0 +1,10 @@
+video 1920x1080 fps=30 duration=6 bg=#141b24
+font bold=../assets/bold.ttf
+rect x=510 y=848 w=800 h=210 radius=18 fill=#f5ede0
+  reveal 0:0 0.55:1 snap 5.4:1 5.95:0 in
+rect x=145 y=848 w=13 h=138 fill=#ed752d
+  scale 0.3:0 0.65:1 snap 5:1 5.3:0 in
+text "Abdul" x=193 y=810 size=72 align=left fill=#161820
+  opacity 0.48:0 0.7:1 5:1 5.2:0
+text "AOFUVERSE STUDIO" x=197 y=893 size=36 align=left fill=#594e46
+  opacity 0.62:0 0.9:1 5:1 5.2:0
